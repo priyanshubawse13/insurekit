@@ -1,0 +1,12 @@
+@import '../../styles/tokens';
+
+.wrapper { display: flex; flex-direction: column; gap: $spacing-xs; }
+.label { font-size: $font-size-sm; font-weight: 500; color: $color-gray-700; font-family: $font-family; }
+.input {
+  padding: $spacing-sm $spacing-md; border: 1px solid $color-gray-300;
+  border-radius: $border-radius-md; font-size: $font-size-sm; font-family: $font-family;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  &:focus { border-color: $color-primary; box-shadow: $focus-ring; outline: none; }
+}
+.error { border-color: $color-error; }
+.errorText { font-size: $font-size-xs; color: $color-error; }

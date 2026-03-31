@@ -1,0 +1,44 @@
+// Color tokens
+$color-primary: #2563eb;
+$color-primary-hover: #1d4ed8;
+$color-secondary: #64748b;
+$color-secondary-hover: #475569;
+$color-danger: #dc2626;
+$color-danger-hover: #b91c1c;
+$color-success: #16a34a;
+$color-warning: #d97706;
+$color-info: #0891b2;
+$color-error: #dc2626;
+
+// Neutrals
+$color-white: #ffffff;
+$color-gray-50: #f9fafb;
+$color-gray-100: #f3f4f6;
+$color-gray-200: #e5e7eb;
+$color-gray-300: #d1d5db;
+$color-gray-500: #6b7280;
+$color-gray-700: #374151;
+$color-gray-900: #111827;
+
+// Typography
+$font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$font-size-xs: 0.75rem;
+$font-size-sm: 0.875rem;
+$font-size-md: 1rem;
+$font-size-lg: 1.125rem;
+
+// Spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 12px;
+$spacing-lg: 16px;
+$spacing-xl: 24px;
+
+// Border
+$border-radius-sm: 4px;
+$border-radius-md: 6px;
+$border-radius-lg: 8px;
+$border-radius-full: 9999px;
+
+// Focus
+$focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.3);
